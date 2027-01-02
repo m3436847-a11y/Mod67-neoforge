@@ -1,6 +1,120 @@
 {
-  "parent": "minecraft:item/generated",
+  "credit": "Mod67 3D Model",
   "textures": {
-    "layer0": "mod67:item/234601"
+    "0": "mod67:item/234601",
+    "particle": "mod67:item/234601"
+  },
+  "elements": [
+    {
+      "name": "6_bottom",
+      "from": [1, 2, 6.5],
+      "to": [7, 4, 9.5],
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"},
+        "down": {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "6_left",
+      "from": [1, 4, 6.5],
+      "to": [3, 14, 9.5],
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"},
+        "down": {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "6_top",
+      "from": [3, 12, 6.5],
+      "to": [7, 14, 9.5],
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"},
+        "down": {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "6_mid",
+      "from": [3, 7, 6.5],
+      "to": [7, 9, 9.5],
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"},
+        "down": {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "6_right_bot",
+      "from": [5, 4, 6.5],
+      "to": [7, 7, 9.5],
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"},
+        "down": {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "7_top",
+      "from": [9, 12, 6.5],
+      "to": [15, 14, 9.5],
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"},
+        "down": {"uv":, "texture": "#0"}
+      }
+    },
+    {
+      "name": "7_right",
+      "from": [13, 2, 6.5],
+      "to": [15, 12, 9.5],
+      "faces": {
+        "north": {"uv":, "texture": "#0"},
+        "east": {"uv":, "texture": "#0"},
+        "south": {"uv":, "texture": "#0"},
+        "west": {"uv":, "texture": "#0"},
+        "up": {"uv":, "texture": "#0"},
+        "down": {"uv":, "texture": "#0"}
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation":,
+      "translation":,
+      "scale": [0.65, 0.65, 0.65]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -25, 0],
+      "translation":,
+      "scale": [0.7, 0.7, 0.7]
+    },
+    "ground": {
+      "translation":,
+      "scale": [0.6, 0.6, 0.6]
+    },
+    "gui": {
+      "rotation": [15, -20, 0],
+      "scale": [0.95, 0.95, 0.95]
+    }
   }
 }
