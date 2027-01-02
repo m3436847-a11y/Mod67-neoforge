@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "mod67:ore_67_placed",
+  "step": "underground_ores"
+}
