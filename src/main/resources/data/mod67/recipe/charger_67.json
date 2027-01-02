@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ISI",
+    "SRS",
+    "ISI"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "S": { "item": "mod67:shard_67" },
+    "R": { "item": "minecraft:redstone_block" }
+  },
+  "result": {
+    "id": "mod67:charger_67",
+    "count": 1
+  }
+}
