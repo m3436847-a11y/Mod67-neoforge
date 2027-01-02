@@ -2,7 +2,9 @@ package com.example.mod67;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.protocol.game.ClientboundStopSoundPacket;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
@@ -41,6 +43,14 @@ public final class Mod67 {
                 public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
                     ItemStack stack = player.getItemInHand(hand);
                     if (!level.isClientSide) {
+                        ResourceLocation soundId = ResourceLocation.fromNamespaceAndPath(MODID, "67_gazan");
+                        ClientboundStopSoundPacket stopPacket = new ClientboundStopSoundPacket(soundId, SoundSource.PLAYERS);
+                        for (ServerPlayer serverPlayer : level.getServer().getPlayerList().getPlayers()) {
+                            if (serverPlayer.level() == level && serverPlayer.distanceToSqr(player) < 4096.0D) {
+                                serverPlayer.connection.send(stopPacket);
+                            }
+                        }
+
                         level.playSound(null, player.getX(), player.getY(), player.getZ(),
                                 SOUND_67.get(), SoundSource.PLAYERS, 1.0F, 1.0F);
                         player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 100, 1));
@@ -57,7 +67,7 @@ public final class Mod67 {
                             entity.push(0.0D, 0.45D, 0.0D);
                         }
                     }
-                    player.getCooldowns().addCooldown(this, 40);
+                    player.getCooldowns().addCooldown(this, 20);
                     return InteractionResultHolder.sidedSuccess(stack, level.isClientSide());
                 }
             });
@@ -74,3 +84,4 @@ public final class Mod67 {
         }
     }
 }
+            
