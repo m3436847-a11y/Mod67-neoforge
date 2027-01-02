@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "DSD",
+    "SRS",
+    "DSD"
+  ],
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "S": { "item": "mod67:shard_67" },
+    "R": { "item": "minecraft:rabbit_foot" }
+  },
+  "result": {
+    "id": "mod67:item_67",
+    "count": 1
+  }
+}
