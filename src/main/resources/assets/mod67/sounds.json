@@ -1,7 +1,10 @@
 {
-  "gazan_67": {
+  "67_gazan": {
     "sounds": [
-      { "name": "mod67:67_gazan", "stream": true }
+      {
+        "name": "mod67:67_gazan",
+        "stream": true
+      }
     ]
   }
 }
